@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SSC</title>
+<meta name="claude:search" content="حاسبة تقديرية للتقاعد المبكر في الضمان الاجتماعي الأردني حسب مشروع تعديل 2026. يدخل المستخدم الجنس وتاريخ الميلاد وعدد الاشتراكات فيعرف إن كان مستثنى ومتى يتقاعد قبل التعديل وبعده، مع معلومات سريعة عن الراتب والإعالة والتمديد.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceff2;--card:#fff;--ink:#16252e;--mute:#566a75;--line:#ccd6dc;--acc:#0f6b7a;--on:#fff;--warn:#8a5a00;--hd:#18313f;--soft:#e3edf0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1a20;--card:#15252c;--ink:#e5eef2;--mute:#9db2bb;--line:#2b434d;--acc:#5bbccb;--on:#06242a;--warn:#e8b95a;--hd:#11262f;--soft:#1b333c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1a20;--card:#15252c;--ink:#e5eef2;--mute:#9db2bb;--line:#2b434d;--acc:#5bbccb;--on:#06242a;--warn:#e8b95a;--hd:#11262f;--soft:#1b333c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Tajawal,Tahoma,sans-serif}
+.top{background:var(--hd);color:#fff;border-bottom:4px solid var(--acc)}
+.top>div{max-width:560px;margin:auto;padding:18px 16px 16px}
+.top h1{font-size:1.7rem;margin:0;line-height:1.3}
+.top p{margin:4px 0 0;color:#c9dde2;font-size:.9rem}
+main{max-width:560px;margin:auto;padding:4px 16px 40px}
+h2{font-size:1.05rem;margin:16px 0 4px;color:var(--acc)}
+p{margin:6px 0}.m{color:var(--mute);font-size:.92rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:14px}
+.box>h2:first-child{margin:-16px -16px 14px;padding:9px 16px;background:var(--soft);border-bottom:1px solid var(--line);border-radius:6px 6px 0 0;font-size:1rem}
+.gt{font-size:.9rem;font-weight:800;color:var(--acc);margin:20px 0 12px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.gt:first-of-type{margin-top:0}
+.q{border:0;padding:0;margin:0 0 14px;min-width:0}
+.q legend,.fl{display:block;font-weight:500;padding:0;margin-bottom:6px}
+input[type=text],input[type=number]{width:100%;font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input[type=text]:focus,input[type=number]:focus{outline:2px solid var(--acc);outline-offset:1px}
+.opts{display:flex;gap:8px}
+.opt{flex:1;position:relative;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:flex;align-items:center;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:.95rem}
+.opt span::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--mute);flex:none}
+.opt input:checked+span{background:var(--soft);border-color:var(--acc);font-weight:800}
+.opt input:checked+span::before{border-color:var(--acc);background:radial-gradient(var(--acc) 42%,transparent 48%)}
+.opt input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
+.btns{display:flex;gap:10px;margin-top:20px}
+button{flex:1;font:800 1.05rem Tajawal,Tahoma,sans-serif;padding:11px;border:1px solid var(--acc);border-radius:6px;background:var(--acc);color:var(--on);cursor:pointer}
+button[type=reset]{background:transparent;color:var(--acc)}
+.big{font-size:1.7rem;font-weight:800;color:var(--acc);line-height:1.35}
+.w{color:var(--warn)}
+table{width:100%;border-collapse:collapse;margin:8px 0}th,td{border:1px solid var(--line);padding:8px 6px;text-align:center}th{background:var(--soft)}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:500;padding:8px 0}ul{padding-inline-start:20px;margin:8px 0}
+@media(min-width:900px){
+.top>div{max-width:none;padding:18px 32px 14px}
+.top h1{font-size:2rem}
+main{max-width:none;display:block;padding:0 32px 48px}
+#f{margin-top:18px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.btns button{flex:0 0 200px}
+#out{padding:0;margin-top:16px;columns:2;column-gap:16px}
+#out>.box{margin:0 0 16px;break-inside:avoid}
+#out>.box:first-child{column-span:all}
+main>section{margin:16px 0 0}
+}
+@media(min-width:1100px){html{font-size:18px}body{font-size:1rem}}
+@media(min-width:1300px){#out{columns:3}}
+@media(min-width:1700px){html{font-size:20px}}
+</style>
+</head>
+<body>
+<header class="top"><div><h1 dir="ltr">SSC</h1>
+<p>تقدير حسب توافقات لجنة العمل النيابية (15/12/2026). القانون لسا ما أُقرّ، وهاي مش حاسبة رسمية.</p></div></header>
+<main>
+<form class="box" id="f">
+<h2>بيانات الاستعلام</h2>
+<div class="cols"><div>
+<div class="gt">بيانات المشترك</div>
+<fieldset class="q"><legend>الجنس</legend><div class="opts"><label class="opt"><input type="radio" name="g" value="0" checked><span>ذكر</span></label><label class="opt"><input type="radio" name="g" value="1"><span>أنثى</span></label></div></fieldset>
+<div class="q"><label class="fl" for="b">تاريخ الميلاد</label><input id="b" type="text" required inputmode="numeric" autocomplete="off" placeholder="مثال: 15/03/1985" dir="ltr" style="text-align:right"></div>
+<div class="q"><label class="fl" for="c">عدد الاشتراكات الحالي</label><input id="c" type="number" required min="0" max="600" inputmode="numeric"></div>
+<fieldset class="q"><legend>مستمر بالاشتراك؟</legend><div class="opts"><label class="opt"><input type="radio" name="k" value="0"><span>لا، موقوف</span></label><label class="opt"><input type="radio" name="k" value="1" checked><span>نعم</span></label></div></fieldset>
+</div><div>
+<div class="gt">نوع التقاعد</div>
+<fieldset class="q"><legend>اختر نوع التقاعد</legend><div class="opts"><label class="opt"><input type="radio" name="t" value="1" checked><span>مبكر</span></label><label class="opt"><input type="radio" name="t" value="0"><span>شيخوخة</span></label></div></fieldset>
+<div class="q"><label class="fl" for="d">تاريخ الإيقاف، وهو نفسه تاريخ التقاعد (اختياري)</label><input id="d" type="text" inputmode="numeric" autocomplete="off" placeholder="مثال: 31/12/2028" dir="ltr" style="text-align:right"></div>
+<div class="gt">المهن الخطرة</div>
+<fieldset class="q"><legend>مهنة خطرة؟ (5 سنوات على الأقل خلال آخر 10)</legend><div class="opts"><label class="opt"><input type="radio" name="j" value="0" checked><span>لا</span></label><label class="opt"><input type="radio" name="j" value="1"><span>نعم</span></label></div></fieldset>
+</div></div>
+<div class="btns"><button>استعلم</button><button type="reset">مكالمة جديدة</button></div>
+</form>
+<div id="out" aria-live="polite"></div>
+<section class="box"><h2>معلومات سريعة</h2>
+<p class="m">من ملخص التعديلات، ومشروع القانون لسا ما أُقرّ.</p>
+<details><summary>احتساب الراتب</summary><ul><li>2.5% لأول 1500 دينار و2% لما يزيد، بدون تغيير.</li><li>المتوسط على آخر 60 شهر، وبما لا يزيد عن 60% في بداية الـ84 اشتراك الأخيرة.</li><li>أقل من 24 اشتراك قبل 1/1/2030 (منها 6 في 2027): على كامل مدة الاشتراك.</li></ul></details>
+<details><summary>الإعالة</summary><ul><li>الأول: 12%، من 10 إلى 100 دينار.</li><li>الثاني والثالث: 6% لكل واحد، من 10 إلى 25 دينار.</li><li>أصحاب 216 اشتراك (ذكور) و180 (إناث) قبل 1/3/2014 يحتفظون بالاستثناء حتى 1/1/2028.</li></ul></details>
+<details><summary>التمديد وإضافة المدد</summary><ul><li>التمديد أُلغي، ولا يجوز إلا لمن أكمل السن القانونية. الحالات القائمة تستمر حتى انتهائها، بدون زيادة معامل المنفعة.</li><li>إضافة المدد على آخر أجر، بشرط ما يقل عن المتوسط اللي بنحسب عليه الراتب.</li></ul></details>
+<details><summary>الحد الأدنى للتقاعد</summary><ul><li>توافق اللجنة (بترا، 15/12/2026): رفعه من 200 إلى 220 دينار (إجمالي).</li><li>التمويل من صندوق تكافلي بينشأ في مؤسسة الضمان، لدعم الاستدامة وتحسين الرواتب المتدنية.</li></ul></details>
+<details><summary>التقاعد المبكر: سن وخصم واستثناء</summary><ul><li>القانون القديم: اللي حقق 45 سنة و300 اشتراك قبل 1/1/2028.</li><li>المستثنى: عنده 180 اشتراك قبل 1/1/2028 أو عمره 40 سنة فأكثر بهاد التاريخ، وبتقاعد من عمر 50 بـ252 اشتراك (ذكر) أو 228 (أنثى).</li><li>غير المستثنى: من عمر 50 بـ360 اشتراك (ذكر) أو 300 (أنثى).</li><li>معامل الخصم السنوي نزل من 4% إلى 2.5%.</li><li>توسعت الفئات المستثناة من شروط المبكر: أكثر من 700 ألف مشترك فعال وحوالي 218 ألف غير فعال (حسب مدير عام المؤسسة).</li><li>للمستثنى: حقوقه واشتراكاته لغاية نهاية 2027 بالخصم الحالي، والاشتراكات من 2028 بالخصم الجديد.</li></ul></details>
+<details><summary>الجمع بين الراتب والعمل</summary><p>المتقاعد مبكراً بيقدر يجمع بين راتبه التقاعدي وأجره من العمل إذا تحققت الشروط كلها:</p><ul><li>يكون مستوفي شروط التقاعد (العمر وعدد الاشتراكات).</li><li>ما يتقاعد مباشرة: لازم يضل مستوفي الشروط 5 سنوات، وبعدين يتقاعد.</li><li>يكون راتبه التقاعدي أقل من 300 دينار.</li><li>(توافق اللجنة).</li></ul></details>
+<details><summary>تقاعد الوفاة الطبيعية والبدلات</summary><p>توسعة تخصيص رواتب تقاعد الوفاة الطبيعية لورثة المؤمن عليهم اللي بتقع وفاتهم خارج الخدمة، مع توسع في بعض البدلات التأمينية.</p></details>
+</section>
+</main>
+<script>
+// الجدول رقم (5): نسبة الخصم بالقانون الحالي حسب العمر المكتمل (من 45 سنة)
+const T5M=[20,18,16,14,12,11,10,9,8,7,6,5,4,3,2], T5F=[14,12,10,8,7,6,5,4,3,2];
+const t5=(a,male)=>(male?T5M:T5F)[Math.floor(a/12)-45]||0;
+const r1=x=>Math.round(x*10)/10;
+const $=i=>document.getElementById(i), today=new Date(), NOW=today.getFullYear()*12+today.getMonth();
+const P=v=>{
+ v=String(v).trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+ let m=v.match(/^(\d{1,4})\D+(\d{1,2})\D+(\d{1,4})$/)||v.match(/^(\d{2})(\d{2})(\d{4})$/)||v.match(/^(\d{4})(\d{2})(\d{2})$/);
+ if(!m)return null;
+ let D,M,Y;
+ if(m[1].length===4){Y=+m[1];M=+m[2];D=+m[3]}else{D=+m[1];M=+m[2];Y=+m[3]}
+ if(Y<1900||Y>2200||M<1||M>12||D<1)return null;
+ const t=new Date(Y,M-1,D);
+ return t.getMonth()===M-1&&t.getDate()===D?[Y,M,D]:null;
+};
+const err=t=>{$('out').innerHTML='<div class="box w"><p>'+t+'</p></div>'};
+$('f').onsubmit=e=>{
+e.preventDefault();
+const R=n=>$('f').elements[n].value==='1', male=!R('g'), job=R('j'), haz=job, go=R('k');
+const bd=P($('b').value);
+if(!bd||bd[0]<1940||bd[0]>2012){err('تاريخ الميلاد مش واضح. اكتبه هيك: 15/03/1985');return}
+const dv=$('d').value.trim(), rd=dv?P(dv):null;
+if(dv&&!rd){err('تاريخ الإيقاف مش واضح. اكتبه هيك: 31/12/2028');return}
+const stopM=(rd&&go)?rd[0]*12+rd[1]-1:null, stopT=stopM===null?null:stopM-(rd[2]<16?1:0);
+if(stopM!==null&&stopM<NOW){err('تاريخ الإيقاف بالماضي، دخّل تاريخ حالي أو مستقبلي، أو اختار إنك موقوف عن الاشتراك.');return}
+const acc=t=>go?Math.max(0,(stopT===null?t:Math.min(t,stopT))-NOW):0;
+const [y,mo,dd]=bd, born=y*12+mo-1, c=+$('c').value, late=dd>=16?1:0;
+const at2028=c+acc(2028*12-1), byAge=y<1988, byCon=at2028>=180, ex2=c>0&&(byAge||byCon);
+const base=male?252:228, cap=male?360:300, hb=male?216:180, hc=male?300:240;
+const steps=yr=>Math.max(0,yr-2027);
+const oldRule=(age,n)=>(age>=600&&n>=base)||(age>=540&&n>=300);
+const dayOf=(ok,a,n,yr,t)=>Math.max(!ok(a,n-1,yr,t)?16:1,!ok(a-1,n,yr,t)?dd:1);
+function find(ok){
+ for(let t=NOW;t<=NOW+720;t++){
+  const n=c+acc(t), age=t-born, yr=Math.floor(t/12);
+  if(ok(age,n,yr,t))return{t,age,n,yr,day:dayOf(ok,age,n,yr,t)};
+ }
+ return null;
+}
+const hazOld=(a,n)=>a>=540&&n>=hb;
+const hEnd=male?2041:2037;
+const hazNew=(a,n,yr)=>yr<=hEnd&&a>=540+6*steps(yr)&&n>=hb+6*steps(yr);
+const before=find((a,n)=>oldRule(a,n)||(haz&&hazOld(a,n)));
+const cat1=!!find((a,n,yr,t)=>t<2028*12&&a>=540&&n>=300), cat=cat1?1:ex2?2:3, ex=cat<3;
+const rule=(a,n)=>cat===1?oldRule(a,n):cat===2?(a>=600&&n>=base):(a>=600&&n>=cap);
+const normal=find((a,n)=>rule(a,n));
+const hz=haz?find(hazNew):null;
+let after=normal, path='المبكر العادي';
+if(hz&&(!after||hz.t<after.t)){after=hz;path='المهن الخطرة'}
+const oldAge=male?(y<1970?720:720+6*Math.min(6,y-1969)):(y<1975?660:660+6*Math.min(6,y-1974));
+let old=find((a,n)=>a>=oldAge&&n>=180);
+const age=a=>Math.floor(a/12)+' سنة'+(a%12?' و'+a%12+' شهر':'');
+const when=r=>{if(r.d)return r.d;
+ if(!R('t')){const t=r.t, day=r.day||1;return String(day).padStart(2,'0')+'/'+String(t%12+1).padStart(2,'0')+'/'+Math.floor(t/12)}
+ const t=r.t+(r.t>NOW&&r.day>=16?1:0);return '01/'+String(t%12+1).padStart(2,'0')+'/'+Math.floor(t/12)};
+function findFree(ok){for(let t=NOW;t<=NOW+720;t++){const n=c+(go?t-NOW:0),age=t-born,yr=Math.floor(t/12);if(ok(age,n,yr,t))return{t,age,n,yr,day:dayOf(ok,age,n,yr,t)}}return null}
+const show=r=>r?(r.d?'التقاعد بتاريخ '+r.d:r.t===NOW?'محقق الشروط حالياً':when(r))+'<p>عمرك '+age(r.age)+'، واشتراكاتك '+r.n+'</p>':'ما بتتحقق الشروط بهاي المعطيات';
+
+const early=R('t');
+let unmet=null;
+if(stopM!==null){
+ const d=String(rd[2]).padStart(2,'0')+'/'+String(rd[1]).padStart(2,'0')+'/'+rd[0], t=Math.max(NOW,stopM-late), n=c+acc(stopT), a=t-born, yr=Math.floor(t/12), RR={t,age:a,n,yr,d};
+ const ok=early?(rule(a,n)||(haz&&hazNew(a,n,yr))):(a>=oldAge&&n>=180);
+ if(ok){after=RR;old=RR;path=(early&&!rule(a,n))?'المهن الخطرة':'المبكر العادي'}
+ else{after=null;old=null;unmet=RR;const okF=early?(a2,n2,y2)=>rule(a2,n2)||(haz&&hazNew(a2,n2,y2)):(a2,n2)=>a2>=oldAge&&n2>=180;unmet.later=findFree(okF);const L2=unmet.later;if(early&&L2&&L2.age>=oldAge)unmet.later=null;
+}
+}
+const now=early?after:old;
+if(early&&after&&after.age>=oldAge){
+ $('out').innerHTML='<div class="box"><h2>أقرب تقاعد مبكر (القانون الجديد)</h2><div class="big">ما بيستحق تقاعد مبكر</div><p>شروط المبكر بتتحقق عند '+when(after)+' وعمرك '+age(after.age)+'، وهاد أكبر من أو بساوي عمر الشيخوخة ('+age(oldAge)+').</p><p><b>بس بتستحق تقاعد الشيخوخة:</b></p><div class="big">'+show(old)+'</div></div><div class="box w"><p>تقدير أولي، والقانون الجديد غير نافذ. حوّل حالات استثناءات 42 و43 و44، والمدد غير الفعلية.</p></div>';
+ if(innerWidth<900)$('out').scrollIntoView();
+ return;
+}
+let h='<div class="box"><h2>'+(early?'أقرب تقاعد مبكر (القانون الجديد)':'تقاعد الشيخوخة (القانون الجديد)')+'</h2><div class="big">'+(unmet?'الشروط مش متحققة بتاريخ '+unmet.d+'</div><p>عمرك '+age(unmet.age)+'، واشتراكاتك '+unmet.n+'</p><p><b>'+(unmet.later?'لو استمريت بالاشتراك، بتستحق بتاريخ '+when(unmet.later)+'</b> (عمرك '+age(unmet.later.age)+'، واشتراكاتك '+unmet.later.n+')':'ما بتتحقق الشروط حتى لو استمريت بالاشتراك</b>')+'</p><div>':show(now))+'</div>'+(early&&now?'<p class="m">المبكر بتقدّم معاملته خلال أول 15 يوم من الشهر.</p>':'');
+if(early){
+ h+='<p><b>'+(cat===1?'استوفى شروط المبكر قبل 1/1/2028 (بيتقاعد على القانون القديم)':cat===2?'مستثنى من تعديلات المبكر':'مش مستثنى، بتنطبق عليه التعديلات')+'</b></p>';
+}else{
+ h+='<p>العمر المطلوب: '+age(oldAge)+' بدل '+(male?60:55)+(oldAge>(male?720:660)?' (بتنطبق عليه التعديلات)':' (ما تغير عليه العمر)')+'</p>';
+}
+const ch=[];
+if(!early){ch.push(oldAge>(male?720:660)?'عمر الشيخوخة صار '+age(oldAge)+' بدل '+(male?60:55):'عمر الشيخوخة ما تغير');ch.push('الاشتراكات المطلوبة 180 كما هي')}
+else if(cat===1){ch.push('بيتقاعد على القانون القديم: عمر 45 سنة و300 اشتراك (حققها قبل 1/1/2028)');ch.push('اشتراكاته من 2028 بالخصم الجديد 2.5%، مش جدول (5)')}
+else if(cat===2){ch.push('مستثنى: عمر 50 فأكثر و'+base+' اشتراك، وما بينطبق عليه طريق 45 سنة');ch.push('الخصم على اشتراكاته من 2028 بمعامل 2.5%')}
+else{
+if(path==='المبكر العادي')ch.push('الاشتراكات المطلوبة صارت '+cap+' بدل '+base+' (عمر 50 فأكثر)');
+if(path==='المهن الخطرة')ch.push('أقرب طريق إله المهن الخطرة بشروطها المتدرجة');
+if(before&&after)ch.push(after.t>before.t?'موعده تأخر '+age(after.t-before.t):'موعده ما تأخر');
+ch.push('طريق 45 سنة مع 300 اشتراك ما بنطبق عليه (إلا لمن حققه قبل 1/1/2028)');
+ch.push('اشتراكاته من 2028 بالخصم الجديد 2.5% عن كل سنة قبل عمر الشيخوخة، وقبلها بالجدول رقم (5)')}
+if(early&&path==='المهن الخطرة')ch.push('المهن الخطرة: الخصم كله حسب الجدول رقم (5) حتى لو تقاعد بعد 2028، بدون تقسيم فترات وبدون خصم 2.5%');ch.push('اشتراك الـ1% للمهن الخطرة صار على المؤمن عليه: نسبة الاقتطاع من راتبه 8.5% بدل 7.5%');
+ch.push('الحد الأدنى الإجمالي للراتب التقاعدي صار 220 دينار بدل 200');
+if(early)ch.push('بتقدر تجمع راتبك المبكر مع أجر عملك بشرطين: (1) تكون مستوفي شروط التقاعد (العمر وعدد الاشتراكات) وما تقاعدت مباشرة، يعني مرّ عليك 5 سنوات وأنت مستوفي الشروط وبعدين تقاعدت، (2) راتبك التقاعدي أقل من 300 دينار');
+h+='</div><div class="box"><h2>شو تغير عليه</h2><ul><li>'+ch.join('</li><li>')+'</li></ul>';
+if(early&&haz){
+ const cur=find(hazOld), q=hz?{a:540+6*steps(hz.yr),n:hb+6*steps(hz.yr)}:null;
+ h+='</div><div class="box"><h2>تفاصيل المهن الخطرة</h2><div class="big">'+(hz?(hz.t===NOW?'محقق الشروط حالياً':when(hz)):'ما بتتحقق الشروط بهاي المعطيات')+'</div>';
+ if(hz)h+='<p>عمرك '+age(hz.age)+'، واشتراكاتك '+hz.n+'</p>';
+ h+='<ul>';
+ if(q)h+='<li>الشروط عند هذا الموعد: عمر '+age(q.a)+' واشتراك '+q.n+' على الأقل</li>';
+ h+='<li>الشروط: عمر 45 سنة و'+hb+' اشتراك (و60 اشتراك مهن خطرة خلال آخر 10 سنوات)'+(cur?' (موعده '+(cur.t===NOW?'حالياً':when(cur))+')':'')+'</li><li>من تقدّم بطلب التقاعد قبل 1/1/2028 بيتقاعد على الشروط الحالية. بعد 1/1/2028 ما في استثناء حتى لو كان مستوفي الشروط سابقاً، وبيزيد السن 6 أشهر والاشتراكات 6 أشهر</li>';
+ h+='<li>من 2028 الشروط بتتدرج كل سنة (عمر واشتراكات) لحد '+hEnd+' (عمر '+age(540+6*steps(hEnd))+' و'+hc+' اشتراك)، وبعدها ما في تقاعد مبكر للمهن الخطرة</li>';
+ if(hz&&cur)h+='<li>'+(hz.t>cur.t?'موعده تأخر '+age(hz.t-cur.t)+' عن القانون الحالي':'موعده ما تأخر عن القانون الحالي')+'</li>';
+ if(hz&&normal)h+='<li>'+(hz.t<=normal.t?'طريق المهن الخطرة هو الأقرب':'طريق المبكر العادي أقرب ('+when(normal)+')')+'</li>';
+ else if(!hz&&normal)h+='<li>المتاح إله طريق المبكر العادي: '+when(normal)+'</li>';
+ h+='<li>الخصم على المهن الخطرة: حسب الجدول رقم (5) لكل اشتراكاته حتى لو تقاعد بعد 2028، بدون تقسيم فترات وبدون خصم 2.5%</li><li>اشتراك الـ1% للمهن الخطرة صار على المؤمن عليه، فنسبة الاقتطاع من راتبه 8.5% بدل 7.5%</li></ul>';
+}
+if(early&&job&&!haz){
+ h+='</div><div class="box w"><h2>المهن الخطرة</h2><p>ما بنطبق عليه طريق المهن الخطرة: لازم 60 اشتراك (5 سنوات) بمهنة خطرة خلال آخر 10 سنوات.</p>';
+}
+function ded(r,hzp,lbl,showBefore,title){
+ let h='';
+ const cur=t5(r.age,male);
+const old_n=hzp?r.n:Math.min(at2028,r.n), new_n=r.n-old_n;
+const yrs=Math.max(0,Math.floor((oldAge-r.age)/12)), p=!new_n?0:r1(2.5*yrs);
+const nw=hzp?cur:r1((old_n*cur+new_n*p)/r.n), diff=r1(nw-cur);
+ h+='</div><div class="box"><h2>'+(title||'مقارنة الخصم')+'</h2><p class="m">عند موعد '+lbl+'، عمر '+age(r.age)+'</p><table><tr><th></th><th>القانون الحالي</th><th>القانون الجديد</th></tr><tr><td>نسبة الخصم</td><td>'+cur+'%</td><td>'+nw+'%</td></tr><tr><td>الخصم من كل 100 دينار راتب</td><td>'+r1(cur)+'</td><td>'+r1(nw)+'</td></tr></table>';
+ h+='<p><b>'+(diff>0?'الخصم الجديد أعلى بـ'+diff+' نقطة':diff<0?'الخصم الجديد أقل بـ'+(-diff)+' نقطة':'ما في فرق بنسبة الخصم')+'</b></p>';
+ if(old_n||new_n){h+='<ul>'+(old_n?'<li>على الجدول رقم (5): <b>'+old_n+' اشتراك</b>، بخصم '+cur+'%</li>':'')+(new_n?'<li>على الخصم الجديد: <b>'+new_n+' اشتراك</b>، بخصم '+p+'%</li>':'')+'</ul>';if(old_n&&new_n)h+='<p class="m">النسبة المجمعة موزونة حسب عدد الاشتراكات (تقدير، طريقة الدمج مش منشورة).</p>';}
+ if(hzp)h+='<p class="m">المهن الخطرة: الخصم كله حسب الجدول رقم (5)، بدون تقسيم فترات وبدون خصم الـ2.5%.</p>';
+ if(showBefore&&before&&before.t!==r.t)h+='<p>على القانون الحالي أقرب موعد إله '+(before.t===NOW?'اليوم':when(before))+'، وخصمه وقتها '+t5(before.age,male)+'%.</p>';
+ if(new_n){
+  const L=x=>'<bdi dir="ltr">'+x+'</bdi>';
+  h+='<h2>كيف طلعت النسبة الجديدة؟</h2><ol>';
+  h+='<li><b>خصم الاشتراكات الجديدة:</b> باقي '+yrs+' سنة (بدون كسور) لعمر الشيخوخة ('+age(oldAge)+')<br>'+L(yrs+' × 2.5% = '+p+'%')+'</li>';
+  if(old_n){
+   const A=r1(old_n/r.n*cur), B=r1(nw-A);
+   h+='<li><b>حصة القديم:</b> '+old_n+' من '+r.n+' اشتراك، بخصم '+cur+'%<br>'+L(old_n+' ÷ '+r.n+' × '+cur+'% = '+A+'%')+'</li>';
+   h+='<li><b>حصة الجديد:</b> '+new_n+' من '+r.n+' اشتراك، بخصم '+p+'%<br>'+L(new_n+' ÷ '+r.n+' × '+p+'% = '+B+'%')+'</li>';
+   h+='<li><b>المجموع:</b><br>'+L(A+'% + '+B+'% = '+nw+'%')+'</li></ol>';
+   h+='<p class="m">طريقة جمع الحصتين تقدير، مش منشورة رسمياً.</p>';
+  }else h+='<li>كل اشتراكاته بعد 1/1/2028، فبتنحسب على الخصم الجديد، والنسبة '+nw+'%.</li></ol>';
+ }
+ h+='<p class="m">نسب الجدول (5) من مواقع قانونية غير رسمية، وللمشمولين قبل 1/10/2019. في تصريح منشور بأرقام مختلفة شوي (10% على عمر 50 و4% على 55)، وفي استثناءات لأصحاب الاشتراكات الطويلة قبل 2014. تأكد من المؤسسة.</p>';
+ return h;
+}
+if(early&&after){
+ const both=haz&&hz&&stopM===null&&path!=='المهن الخطرة';
+ if(both)h+='<p><b>عندك مهنة خطرة، فبتقدر تتقاعد بطريقين، وبيختلف الحساب بينهم:</b> طريق المبكر العادي (الأقرب) عليه الخصم الجديد، وطريق المهن الخطرة (أبعد) كل خصمه على الجدول رقم (5).</p>';
+ h+=ded(after,path==='المهن الخطرة',after.d||(after.t===NOW?'اليوم':when(after)),true,both?'مقارنة الخصم: طريق المبكر العادي':null);
+ if(both)h+=ded(hz,true,hz.t===NOW?'اليوم':when(hz),false,'مقارنة الخصم: طريق المهن الخطرة');
+}
+h+='</div><div class="box w"><p>تقدير أولي، والقانون الجديد غير نافذ. حوّل حالات استثناءات 42 و43 و44، والمدد غير الفعلية.</p></div>';
+$('out').innerHTML=h;
+if(innerWidth<900)$('out').scrollIntoView();
+};
+$('f').onreset=()=>{$('out').innerHTML=''};
+</script>
+</body>
+</html>
